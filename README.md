@@ -38,6 +38,10 @@ uniget package ignored add --manager winget --id Blizzard.BattleNet
 
 ## Evidence
 
-The failures come from one PC's UniGetUI history, 16 Nov to 6 Dec 2026. That PC runs UniGetUI 2026.3.6, WinGet 1.30.310 and Windows 11 Pro build 26300. A failure that happened once, or that had a cause outside the package such as a network error, isn't listed.
+The failures come from one PC's UniGetUI history, Nov 16 to Dec 6, 2026. That PC runs UniGetUI 2026.3.6, WinGet 1.30.310 and Windows 11 Pro build 26300. A failure that happened once, or that had a cause outside the package such as a network error, isn't listed.
 
 The `updates_itself` values come from the vendor pages and WinGet manifests in `source`.
+
+## License
+
+Copyright (C) 2026 kaydenpmd. The list is licensed under [GPL-3.0](LICENSE).

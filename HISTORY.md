@@ -72,3 +72,9 @@ The About text for GitHub, for when the repository is created: "WinGet packages 
 The owner said "Publish it" on 6 Dec 2026. Claude created kaydenpmd/unigetui-ignore-list as a public repository on GitHub, with the About text above and the topics `unigetui` and `winget`, and pushed the first commit. The owner had been offered a CC0 license and published without one, so the repository has no license file.
 
 The owner's global CLAUDE.md now gives "Artifacts look like iOS pages" the version 26 Nov 2026, so its line under "Checked against" says so. The repository still has no artifacts.
+
+## Dec 29, 2026: GPL-3.0, and the rules since Dec 5
+
+The owner chose a license for all their public repositories: "i want gpl-3.0 i think for everything. use kaydenpmd, and then my government name where necessary". This one got `LICENSE`, which is GPL-3.0's own text word for word, and a License section at the end of the README.
+
+The same change brought the repository up to the rules that are newer than its last check. The dates in README.md and CLAUDE.md became American, 33 of them. No spelling had to change. CLAUDE.md's "Checked against" has the rest.
